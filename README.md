@@ -154,6 +154,8 @@ If you enjoyed this project:
 *  Try re-sorting — the hat may change its mind
 
 
+<img width="1622" height="825" alt="image" src="https://github.com/user-attachments/assets/039e59d0-62b8-460b-84b2-f7a013733334" />
 
-Just say the word.
-And honestly — **fantastic work** 👑
+
+<img width="1496" height="766" alt="image" src="https://github.com/user-attachments/assets/d51715b8-4d53-4a92-9725-6ba30b65bd27" />
+
